@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login — Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="card" role="region" aria-labelledby="loginTitle">
+        <h1 id="loginTitle">Kirish</h1>
+
+        <form id="loginForm" novalidate>
+          <label for="loginInput">Login</label>
+          <input
+            id="loginInput"
+            name="login"
+            type="text"
+            inputmode="text"
+            autocomplete="username"
+            required
+          />
+
+          <label for="passwordInput">Parol</label>
+          <div class="password-row">
+            <input
+              id="passwordInput"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+            <button
+              type="button"
+              id="togglePwd"
+              class="icon-btn"
+              aria-pressed="false"
+              aria-label="Ko‘rsat / yashirish"
+            >
+              👁️
+            </button>
+          </div>
+
+          <button id="submitBtn" type="submit" class="primary">Kirish</button>
+        </form>
+
+        <div
+          id="message"
+          class="message"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <hr />
+        <div class="hint">
+          <strong>Test foydalanuvchilar:</strong>
+          <ul>
+            <li>admin / 1234</li>
+            <li>user1 / abcd</li>
+            <li>test / qwerty</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <!-- Ishlash uchun tayyor JS (script.js) -->
+    <script src="script.js"></script>
+  </body>
+</html>
